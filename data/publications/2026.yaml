@@ -27,7 +27,7 @@ new_publication_2026_01:
   pages: 149-154
   doi: 
   link: https://ieeexplore.ieee.org/abstract/document/11670280/
-  citations: 0
+  citations: 1
 
 
 example_preprint:
@@ -104,7 +104,7 @@ preprint_03:
   year: 2026
   month: 3
   url: https://arxiv.org/abs/2603.22672
-  citations: 1
+  citations: 2
 
 
 journal_2026_01:
@@ -154,7 +154,7 @@ conference_2026_02:
   month: 5
   pages: 2811-2815
   doi: https://doi.org/10.1109/icassp55912.2026.11464084
-  citations: 2
+  citations: 3
 
 
 conference_2026_03:
