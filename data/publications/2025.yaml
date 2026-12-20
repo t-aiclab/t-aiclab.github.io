@@ -10,7 +10,7 @@ preprint_04:
   month: 11
   doi: https://doi.org/10.48550/arxiv.2511.04144
   url: https://arxiv.org/abs/2511.04144
-  citations: 37
+  citations: 39
   citations_by_year:
     2026: 2
 
@@ -101,7 +101,7 @@ journal_2025_06:
   volume: 139
   pages: 109604
   doi: https://doi.org/10.1016/j.engappai.2024.109604
-  citations: 18
+  citations: 19
   citations_by_year:
     2025: 3
     2026: 5

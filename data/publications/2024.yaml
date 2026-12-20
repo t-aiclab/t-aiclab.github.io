@@ -158,7 +158,7 @@ journal_2024_10:
   number: 3
   pages: 153
   doi: https://doi.org/10.3390/bios14030153
-  citations: 18
+  citations: 19
   citations_by_year:
     2024: 2
     2025: 6
@@ -316,7 +316,7 @@ conference_2024_12:
   month: 7
   pages: 57-68
   doi: https://doi.org/10.1007/978-981-97-5498-4_5
-  citations: 19
+  citations: 20
   citations_by_year:
     2025: 6
     2026: 3
